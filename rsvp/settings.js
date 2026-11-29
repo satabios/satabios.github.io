@@ -11,7 +11,7 @@ window.WEDDING_SETTINGS = {
   },
   "event": {
     "date": "12 February 2027",
-    "venue": "Concord Murugan Temple",
+    "venue": "Concord Murugan Temple (Thamarai Arangam)",
     "address": "1803 Second Street, Concord, CA 94519",
     "city": "Concord, California",
     "muhurtham": "9:00AM - 10:30 AM",
@@ -40,7 +40,7 @@ window.WEDDING_SETTINGS = {
       "rsvp": "RSVP"
     },
     "home": {
-      "01_a_south_indian_wedding_a_little_california_soul": "01 — A SOUTH INDIAN WEDDING · A LITTLE CALIFORNIA SOUL",
+      "01_a_south_indian_wedding_a_little_california_soul": "",
       "chennai_bengaluru": "CHENNAI × BENGALURU",
       "two_nerds": "Two nerds.",
       "one_big": "   One big",
@@ -104,8 +104,8 @@ window.WEDDING_SETTINGS = {
       "join_us": "Join us at {{event.venue}} in {{event.city}}.",
       "flying_in": "Flying in?",
       "drive_time": " — tap for your current drive time.",
-      "arrival": "Arrival and parking details will be as followed.",
-      "parking_heading": "Parking Concerns:",
+      "arrival": "",
+      "parking_heading": "Parking Details:",
       "parking_options": "3rd street lot, Safeway Triangle parking, CVS parking, plus street parking",
       "elevator": "An elevator be functional and unlocked to use during the event."
     },

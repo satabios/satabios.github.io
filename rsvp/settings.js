@@ -139,6 +139,10 @@ window.WEDDING_SETTINGS = {
       "people_in_your_party": "People in your party",
       "send_rsvp": "Send RSVP "
     },
+    "registry": {
+      "message": "Your love and support mean the world to us. If you’d like to give a gift, we’re saving for our future home, a few upgrades to make it our own, and our honeymoon. Thank you for being part of our next chapter, near or far.",
+      "link": "Visit our registry"
+    },
     "final-words": {
       "registry": "Visit our registry",
       "received": "RSVP RECEIVED",

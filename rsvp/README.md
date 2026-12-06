@@ -38,6 +38,10 @@ The supplied standalone HTML is a snapshot of the current settings. For a fresh 
 
 This uses only Python's standard library and writes `wedding-rsvp-mobile-desktop.html`. The GitHub Pages version reads `settings.js` directly and does not need this step.
 
+## Analytics
+
+The RSVP page loads Google Tag Manager container `GTM-PJ7XB4VT`; it does not add the root site's GA4 tag. Configure and publish the RSVP GA4 tag inside that GTM container. If the container ID changes, update the head and noscript snippets in `index.html`, then regenerate the standalone HTML.
+
 ## RSVP status
 
 Only Name and People in your party are requested. Until an endpoint is supplied, submission displays “Replies aren’t open yet.” With Google Sheets, the illustrated thank-you appears once the script confirms it saved the reply. Edit the thank-you text under `content["final-words"]`.

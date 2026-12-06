@@ -23,6 +23,9 @@ window.WEDDING_SETTINGS = {
     "maxPartySize": 8,
     "closedMessage": "Replies aren’t open yet. Please check back soon."
   },
+  "registry": {
+    "url": "https://www.zola.com/registry/sathyaprakashandsushmitha"
+  },
   "motion": {
     "enabledByDefault": true
   },
@@ -37,6 +40,7 @@ window.WEDDING_SETTINGS = {
       "04_travel": "Travel",
       "05_food": "Food",
       "06_rsvp": "RSVP",
+      "07_registry": "Registry",
       "rsvp": "RSVP"
     },
     "home": {
@@ -136,6 +140,7 @@ window.WEDDING_SETTINGS = {
       "send_rsvp": "Send RSVP "
     },
     "final-words": {
+      "registry": "Visit our registry",
       "received": "RSVP RECEIVED",
       "heading": "You’re on the list!",
       "heading_accent": "See you in Concord.",

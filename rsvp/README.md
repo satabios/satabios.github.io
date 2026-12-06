@@ -20,6 +20,7 @@ Edit `settings.js`, save, and reload. Keep quotation marks and commas valid; do 
 - `motion.enabledByDefault`: desktop default. A visitor’s saved motion choice and system reduced-motion preference take precedence. Mobile layouts and touch-first devices use still artwork.
 - `rsvp.endpoint`: the Google Apps Script web app URL ending in `/exec`, or the endpoint of a compatible JSON form service. Keep it blank until the service is deployed. Never put secret API keys here.
 - `rsvp.maxPartySize`: 1–30; updates the choices and validation together.
+- `registry.url`: the external registry link shown in the navigation and RSVP confirmation.
 
 Text containing `{{event.date}}`, `{{event.venue}}`, `{{event.address}}`, `{{event.city}}`, `{{event.muhurtham}}`, or `{{event.lunchTime}}` automatically reuses that shared event value. Keep these placeholders wherever you want automatic synchronization. To write literal braces, remove or change the placeholder.
 

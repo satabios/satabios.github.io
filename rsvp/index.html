@@ -1615,7 +1615,8 @@ body{font-family:var(--font-body);font-size:1rem;line-height:1.65;font-synthesis
 .figma-canvas [data-type-flow]>[data-type="body"][data-node-id],
 .figma-canvas [data-type-flow]>.figma-bio-details[class]{font-family:var(--font-body);font-size:calc(1rem / var(--type-scale));font-weight:400;font-style:normal;line-height:1.65;letter-spacing:normal;color:var(--ink);white-space:normal}
 .figma-canvas [data-type="body"]>:is(p,span),.figma-bio-details p{font:inherit;line-height:inherit;letter-spacing:inherit;white-space:normal}
-.figma-canvas [data-type-flow]>[data-type="heading"]{font-family:var(--font-heading);font-size:calc(3rem / var(--type-scale));font-style:normal;font-weight:400;line-height:1.12;letter-spacing:-.025em;white-space:normal;overflow-wrap:normal}
+.figma-canvas [data-type-flow]>[data-type="heading"],
+#registry .registry-link{font-family:var(--font-heading);font-size:calc(3rem / var(--type-scale));font-style:normal;font-weight:400;line-height:1.12;letter-spacing:-.025em;white-space:normal;overflow-wrap:normal}
 .figma-canvas [data-type-flow]>h1[data-type="heading"]{font-size:calc(4.5rem / var(--type-scale));line-height:1.08}
 .figma-canvas [data-type-flow]>h3[data-type="heading"]{font-size:calc(2rem / var(--type-scale));line-height:1.15}
 .figma-canvas :is(h1,h2,h3)[data-type] :is(p,span){font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit;white-space:normal}
@@ -1780,7 +1781,8 @@ body{font-family:var(--font-body);font-size:1rem;line-height:1.65;font-synthesis
 @media (width<=1049px){
  :root{--type-scale:1}
  .figma-canvas [data-type-flow]{gap:16px}
- .figma-canvas [data-type-flow]>[data-type="heading"]{font-size:clamp(2rem,6vw,3rem)}
+ .figma-canvas [data-type-flow]>[data-type="heading"],
+ #registry .registry-link{font-size:clamp(2rem,6vw,3rem)}
  .figma-canvas [data-type-flow]>h1[data-type="heading"]{font-size:clamp(2.75rem,9vw,4.5rem)}
  .figma-canvas [data-type-flow]>h3[data-type="heading"]{font-size:2rem}
  .figma-canvas [data-type-flow]>[data-type="verse"]{font-size:clamp(1.25rem,4.8vw,1.875rem)!important}
@@ -1822,7 +1824,8 @@ body{font-family:var(--font-body);font-size:1rem;line-height:1.65;font-synthesis
  .figma-canvas [data-type-flow]::before{inset:-15px -12px;opacity:var(--paper-wash);filter:blur(18px)}
  .figma-canvas [data-type-flow]{max-width:620px;gap:18px}
  .figma-canvas [data-type-flow]>[data-type="eyebrow"]{font-size:.875rem;letter-spacing:.085em;line-height:1.65}
- .figma-canvas [data-type-flow]>[data-type="heading"]{font-size:clamp(2.2rem,6.2vw,3rem);line-height:1.12}
+ .figma-canvas [data-type-flow]>[data-type="heading"],
+ #registry .registry-link{font-size:clamp(2.2rem,6.2vw,3rem);line-height:1.12}
  .figma-canvas [data-type-flow]>h1[data-type="heading"]{font-size:clamp(3.1rem,10vw,4.5rem)}
  .figma-canvas [data-type-flow]>[data-type="body"][data-node-id],.figma-canvas [data-type-flow]>.figma-bio-details[class]{font-size:1rem;line-height:1.75}
  .figma-canvas [data-type-flow]>[data-type="verse"]{font-size:clamp(1.25rem,4.6vw,1.875rem)!important;line-height:1.9!important;overflow-wrap:anywhere}
@@ -1888,7 +1891,10 @@ body{font-family:var(--font-body);font-size:1rem;line-height:1.65;font-synthesis
 #registry .registry-link{
  display:inline-flex;align-items:center;justify-content:center;min-height:56px;
  padding:.15em .3em;color:var(--clay);
- font:400 clamp(1.95rem,4.4vw,3.5rem)/1.12 var(--font-heading);
+ font-family:var(--font-heading);
+ font-weight:400;
+ line-height:1.12;
+ letter-spacing:-.025em;
  text-decoration:underline;text-decoration-thickness:.055em;text-underline-offset:.17em;
 }
 #registry .registry-link:hover{text-decoration-thickness:.095em}

@@ -13,7 +13,7 @@ page, count = re.subn(
 )
 if count != 1:
     raise SystemExit('The settings block was not found. No export was written.')
-page = page.replace('<script src="./settings.js"></script>', '')
+page = re.sub(r'<script src="\./settings\.js(?:\?[^"]*)?"></script>', '', page, count=1)
 output = folder / 'wedding-rsvp-mobile-desktop.html'
 output.write_text(page, encoding='utf-8')
 print(f'Created {output.name}')

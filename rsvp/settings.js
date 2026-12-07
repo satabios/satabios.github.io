@@ -2,7 +2,7 @@
 // Keep property names and quotation marks; content supports {{event.date}}, etc.
 window.WEDDING_SETTINGS = {
   "site": {
-    "title": "Wedding RSVP · Tea & Forever",
+    "title": "Wedding RSVP",
     "readingScale": 1,
     "paper": "#f6efdf",
     "ink": "#324640",
@@ -12,11 +12,12 @@ window.WEDDING_SETTINGS = {
   "event": {
     "date": "12 February 2027",
     "venue": "Concord Murugan Temple (Thamarai Arangam)",
-    "address": "1803 Second Street, Concord, CA 94519",
-    "city": "Concord, California",
-    "muhurtham": "9:00AM - 10:30 AM",
+    "address": "1803 Second Street, Concord, CA 94519, USA",
+    "city": "Concord, California, USA",
+    "muhurtham": "9:00 AM–10:30 AM",
     "lunchTime": "11:00 AM",
-    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=1803+Second+Street+Concord+CA+94519"
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=1803+Second+Street+Concord+CA+94519",
+    "timeZone": "PST (UTC−8)"
   },
   "rsvp": {
     "endpoint": "https://script.google.com/macros/s/AKfycbzmugDe6Q9BI_fLmXp1twWq5rpAo_l1dymVZ6ya3ztiyswGLxCgzjvPZ2GzTt2uotQ4VA/exec",
@@ -27,7 +28,7 @@ window.WEDDING_SETTINGS = {
     "url": "https://www.zola.com/registry/sathyaprakashandsushmitha"
   },
   "motion": {
-    "enabledByDefault": true
+    "enabledByDefault": false
   },
   "content": {
     "general": {
@@ -35,7 +36,7 @@ window.WEDDING_SETTINGS = {
     },
     "navigation": {
       "01_landing": "Landing",
-      "02_our_story": "Our story",
+      "02_our_story": "Our Little Universe",
       "03_invitation_venue": "Invitation & venue",
       "04_travel": "Travel",
       "05_food": "Food",
@@ -88,19 +89,20 @@ window.WEDDING_SETTINGS = {
       "40": "குறுந்தொகை 40 · செம்புலப் பெயனீரார் ↗"
     },
     "location": {
+      "chapter": "04 — THE VENUE",
       "a_few_journeys": "A few journeys.",
       "one_place_to_meet": "One place to meet.",
       "from_chennai_and_bengaluru_to_the_shores_of_california": "From Chennai and Bengaluru to the shores of California, ",
       "our_story_has_travelled_around_many_places": "Our story has travelled around many places",
-      "and_now_arrives_in_concord": "and now arrives in Concord",
+      "and_now_arrives_in_concord": "and now arrives in {{event.city}}.",
       "the_venue": "THE VENUE AND TIME",
       "concord_murugan_temple": "{{event.venue}}",
       "1803_second_street_concord_ca_94519": "{{event.address}}",
       "get_directions": "Get directions ↗",
-      "muhurtham_time_9_00am_10_30_am": "Muhurtham Time : {{event.muhurtham}}"
+      "muhurtham_time_9_00am_10_30_am": "Muhurtham: {{event.muhurtham}} · {{event.timeZone}}"
     },
     "travel": {
-      "04_travel": "04 — TRAVEL",
+      "04_travel": "05 — TRAVEL",
       "oakland_oak": "Oakland (OAK)",
       "or": " or ",
       "san_francisco_sfo": "San Francisco (SFO)",
@@ -114,7 +116,7 @@ window.WEDDING_SETTINGS = {
       "elevator": ""
     },
     "food": {
-      "05_food_good_company": "05 — FOOD & GOOD COMPANY",
+      "05_food_good_company": "06 — FOOD & GOOD COMPANY",
       "love_laughter": "Love, laughter",
       "a_little_extra": "& a little extra",
       "appalam": "Appalam.",
@@ -122,17 +124,17 @@ window.WEDDING_SETTINGS = {
       "bring_your_appetite": "Bring your appetite ",
       "and_leave_a_little_room_for_some_elaneer_payasam": "And leave a little room for some Elaneer Payasam.",
       "come_for_the_celebration_stay_for_the_saapadu": "Come for the Celebration. Stay for the saapadu!",
-      "join_us_for_lunch_at_11_00_am": "Join us for Lunch at {{event.lunchTime}} "
+      "join_us_for_lunch_at_11_00_am": "Join us for lunch at {{event.lunchTime}} · {{event.timeZone}}"
     },
     "invitation": {
-      "06_rsvp": "06 — RSVP",
+      "06_rsvp": "07 — RSVP",
       "our_favourite": "Our favourite",
       "people": "people.",
       "that_includes_you": "That includes you.",
       "tell_us_you_ll_be_joining_us": "Come celebrate with us. No backsies! Your well wishes are still pending.",
       "one_reply_per_household_is_perfect": "One reply per household is perfect.",
       "our_celebration": "OUR CELEBRATION",
-      "12_february_2027": "{{event.date}}",
+      "12_february_2027": "{{event.date}} · {{event.muhurtham}} · {{event.timeZone}}",
       "concord_murugan_temple": "{{event.venue}}",
       "concord_california": "{{event.city}}",
       "name": "Name",
@@ -150,7 +152,7 @@ window.WEDDING_SETTINGS = {
       "heading_accent": "See you in Concord.",
       "message": "Thank you for making time to celebrate with us. We can’t wait to share a meal, a cup of tea, and a few good laughs.",
       "signoff": "With love, from both of us.",
-      "event": "{{event.date}} · {{event.venue}}",
+      "event": "{{event.date}} · {{event.muhurtham}} · {{event.timeZone}} · {{event.venue}} · {{event.city}}",
       "sent": "RSVP sent"
     }
   }

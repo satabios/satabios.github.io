@@ -1,4 +1,4 @@
-# Tea & Forever — responsive wedding invitation
+# Responsive wedding invitation
 
 One responsive website serves phones, tablets, and desktop computers. There is one set of content and one RSVP form, not separate desktop and mobile copies.
 
@@ -11,7 +11,7 @@ For GitHub Pages, upload `index.html`, `settings.js`, and `.nojekyll` to the pub
 
 Edit `settings.js`, save, and reload. Keep quotation marks and commas valid; do not rename the property keys.
 
-- `event`: wedding date, venue, address, city, muhurtham, lunch time, and directions link.
+- `event`: wedding date, venue, address, city, muhurtham, lunch time, time zone, and directions link.
 - `content`: all invitation text, organized by section. Edit the values on the right. The keys remain stable even if the words change. Multi-line headings have a separate value for each styled line.
 - `site.readingScale`: 1 is the default size; 1.1 makes text 10% larger. It is limited to 0.9–1.3.
 - `site.ink`, `site.accent`: text and accent colours, in six-digit hex format. Artwork colours remain part of the paintings.
@@ -23,7 +23,7 @@ Edit `settings.js`, save, and reload. Keep quotation marks and commas valid; do 
 - `registry.url`: the Zola link on the final Registry scene. The navigation and RSVP confirmation both jump to that scene.
 - `content.registry`: the Registry note and link label.
 
-Text containing `{{event.date}}`, `{{event.venue}}`, `{{event.address}}`, `{{event.city}}`, `{{event.muhurtham}}`, or `{{event.lunchTime}}` automatically reuses that shared event value. Keep these placeholders wherever you want automatic synchronization. To write literal braces, remove or change the placeholder.
+Text containing `{{event.date}}`, `{{event.venue}}`, `{{event.address}}`, `{{event.city}}`, `{{event.muhurtham}}`, `{{event.lunchTime}}`, or `{{event.timeZone}}` automatically reuses that shared event value. Keep these placeholders wherever you want automatic synchronization. To write literal braces, remove or change the placeholder.
 
 Changing a value updates desktop and mobile on the next load. A cached browser may need a hard refresh after a GitHub update.
 

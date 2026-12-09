@@ -1591,7 +1591,7 @@ body{font-family:var(--font-body);font-size:1rem;line-height:1.65;font-synthesis
 .figma-reply-form{font-family:var(--font-body);gap:calc(1.25rem / var(--type-scale))}
 .figma-reply-form label{font:600 calc(.875rem / var(--type-scale))/1.5 var(--font-body)}
 .figma-reply-form input,.figma-reply-form select{font:400 calc(1rem / var(--type-scale))/1.5 var(--font-body);height:auto;min-height:calc(2.875rem / var(--type-scale));padding:.65em .85em}
-.figma-reply-form button,.thanks-copy button{font:600 calc(.875rem / var(--type-scale))/1.5 var(--font-body);white-space:normal}
+.figma-reply-form button,.thanks-copy button,#registry .registry-link{font:600 calc(.875rem / var(--type-scale))/1.5 var(--font-body);white-space:normal}
 .form-error{font:400 calc(.875rem / var(--type-scale))/1.6 var(--font-body)}
 .motion-toggle{font:500 13px/1.5 var(--font-body)}
 .thanks-copy{font:400 calc(1rem / var(--type-scale))/1.65 var(--font-body);height:auto}
@@ -1775,7 +1775,8 @@ body{font-family:var(--font-body);font-size:1rem;line-height:1.65;font-synthesis
  .figma-canvas .figma-reply-form{padding:24px;gap:22px;max-width:620px;background:#fffaf0db;border:1px solid #753d2c40;border-radius:8px}
  .figma-reply-form label{font-size:.875rem;line-height:1.5}
  .figma-reply-form input,.figma-reply-form select{min-height:48px;font-size:1rem!important}
- .figma-reply-form button{min-height:48px;width:100%;font-size:1rem}
+ .figma-reply-form button{min-height:48px;width:100%}
+ .figma-reply-form button,#registry .registry-link{font-size:1rem}
  .motion-toggle{font-size:.875rem;min-height:44px;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));padding:10px 14px}
  #final-words>.figma-canvas{padding-bottom:100px}
  #final-words [data-type-flow]{text-align:center}
@@ -1833,7 +1834,6 @@ body{font-family:var(--font-body);font-size:1rem;line-height:1.65;font-synthesis
 #registry .registry-link{
  display:inline-flex;align-items:center;justify-content:center;min-height:56px;
  padding:.15em .3em;color:var(--clay);
- font:400 clamp(1.95rem,4.4vw,3.5rem)/1.12 var(--font-heading);
  text-decoration:underline;text-decoration-thickness:.055em;text-underline-offset:.17em;
 }
 #registry .registry-link:hover{text-decoration-thickness:.095em}

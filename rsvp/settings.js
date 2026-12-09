@@ -138,8 +138,8 @@ window.WEDDING_SETTINGS = {
       "concord_murugan_temple": "{{event.venue}}",
       "concord_california": "{{event.city}}",
       "name": "Name",
-      "email": "Email (optional)",
-      "phone": "Phone number (optional)",
+      "email": "Email",
+      "phone": "Phone number",
       "people_in_your_party": "People in your party",
       "send_rsvp": "Send RSVP "
     },

@@ -45,7 +45,7 @@ The RSVP page loads Google Tag Manager container `GTM-PJ7XB4VT`; it does not add
 
 ## RSVP status
 
-Only Name and People in your party are requested. Until an endpoint is supplied, submission displays “Replies aren’t open yet.” With Google Sheets, the illustrated thank-you appears once the script confirms it saved the reply. Edit the thank-you text under `content["final-words"]`.
+Name and People in your party are required. Email and phone number are optional. With Google Sheets, the illustrated thank-you appears once the script confirms it saved the reply. Edit the thank-you text under `content["final-words"]`.
 
 ### Connect the RSVP spreadsheet
 
@@ -54,7 +54,7 @@ Only Name and People in your party are requested. Until an endpoint is supplied,
 3. Copy the Web app URL ending in `/exec` into `rsvp.endpoint` in `settings.js`. The `/dev` test URL requires editor access. Keep `index.html` and the edited `settings.js` together on GitHub Pages. To update the standalone HTML too, rerun `python3 export-standalone.py`.
 4. Open the invitation in a private window and submit a sample reply. Check for one row in **Wedding RSVP Replies** and the illustrated thank-you on the site. The script creates the tab on the first reply.
 
-The script points at the supplied RSVP spreadsheet. The web app can append or confirm a submission, and it returns only confirmation metadata. Other form services can still accept a JSON POST with `name` and `guests` and return a successful HTTP status.
+The script adds Email and Phone columns to the existing four-column response tab. For an existing Apps Script deployment, choose **Deploy → Manage deployments → Edit → New version** to publish the updated code at the same URL. Other form services receive a JSON POST with `name`, `guests`, `email`, and `phone` and should return a successful HTTP status once the reply is saved.
 
 ## Verification
 
